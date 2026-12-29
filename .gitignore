@@ -1,0 +1,13 @@
+.dart_tool/
+build/
+*.iml
+.idea/
+android/key.properties
+*.jks
+*.keystore
+android/local.properties
+pubspec.lock.bak
+.env
+*.apk
+*.aab
+android/app/google-services.json

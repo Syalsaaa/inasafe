@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Izin HTTP lokal (cleartext) HANYA aktif saat build debug.
+         Untuk build release/produksi, selalu gunakan HTTPS. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application
+        android:usesCleartextTraffic="true"
+        tools:targetApi="m" />
+</manifest>

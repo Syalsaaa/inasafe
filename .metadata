@@ -1,0 +1,8 @@
+# This file tracks properties of this Flutter project.
+project_type: app
+
+migration:
+  platforms:
+    - platform: root
+    - platform: android
+    - platform: web
